@@ -13,3 +13,8 @@ Add a module from a repository of its own, and bring its later changes in:
 
     git subtree add --prefix=<name> <repository> <branch>
     git subtree pull --prefix=<name> <repository> <branch>
+
+## License
+
+Copyright (C) 2026 Stephan Mikwauschk. GPL-3.0-or-later, see [LICENSE](LICENSE); each module directory carries its own
+copy and names the parts that come from elsewhere.

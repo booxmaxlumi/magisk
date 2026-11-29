@@ -36,3 +36,10 @@ For another button, the input device, key code and duration are in `module/servi
 ## Tests
 
     python3 -I -m unittest discover -s tests
+
+## License
+
+Copyright (C) 2026 Stephan Mikwauschk. GPL-3.0-or-later, see [LICENSE](LICENSE).
+
+`module/META-INF/com/google/android/update-binary` is based on the module installer script of
+[Magisk](https://github.com/topjohnwu/Magisk) (GPL-3.0-or-later).

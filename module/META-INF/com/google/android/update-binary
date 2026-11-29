@@ -1,5 +1,6 @@
 #!/sbin/sh
-# Magisk's module_installer.sh: lets Magisk (and a custom recovery) install this zip.
+# Based on Magisk's scripts/module_installer.sh (https://github.com/topjohnwu/Magisk, GPL-3.0-or-later), shortened in
+# 2026: lets Magisk (and a custom recovery) install this zip.
 
 umask 022
 ui_print() { echo "$1"; }

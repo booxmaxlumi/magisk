@@ -1,0 +1,6 @@
+id=boox-frontbutton-wake
+name=Boox Frontbutton Wake
+version=1.0
+versionCode=1
+author=epaper-dev
+description=A long press of the front button wakes the Onyx Boox, also from standby.
